@@ -1,0 +1,53 @@
+
+{
+  "conferences": [
+    {
+      "id": 1,
+      "titre": "Angular Workshop",
+      "description": "Découvrez les nouveautés d'Angular et développez vos compétences.",
+      "date": "2026-10-15",
+      "lieu": "Tunis",
+      "prix": 50,
+      "imageUrl": "images/conf.jpg",
+      "nbPlaces": 30,
+      "category": "Technologie",
+      "nbLikes": 0
+    },
+    {
+      "id": 2,
+      "titre": "Music Festival 2026",
+      "description": "Un festival musical avec plusieurs artistes et groupes.",
+      "date": "2026-10-22",
+      "lieu": "Sousse",
+      "prix": 80,
+      "imageUrl": "images/conf2.jpg",
+      "nbPlaces": 500,
+      "category": "Musique",
+      "nbLikes": 12
+    },
+    {
+      "id": 3,
+      "titre": "AI & Innovation Conference",
+      "description": "Une conférence consacrée à l'intelligence artificielle et à l'innovation.",
+      "date": "2026-11-18",
+      "lieu": "Hammamet",
+      "prix": 100,
+      "imageUrl": "images/conf3.jpg",
+      "nbPlaces": 0,
+      "category": "Technologie",
+      "nbLikes": 0
+    },
+    {
+      "id": 4,
+      "titre": "Startup Meetup",
+      "description": "Une rencontre entre entrepreneurs, étudiants et professionnels.",
+      "date": "2026-11-05",
+      "lieu": "Tunis",
+      "prix": 30,
+      "imageUrl": "images/conf4.jpg",
+      "nbPlaces": 0,
+      "category": "Business",
+      "nbLikes": 0
+    }
+  ]
+}

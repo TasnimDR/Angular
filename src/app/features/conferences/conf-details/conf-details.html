@@ -1,0 +1,15 @@
+<h1>Conference Details</h1>
+<div class="container">
+	<ul>
+	<li>{{ confD()?.titre }}</li>
+	<li>{{ confD()?.description }}</li>
+	<li>{{ confD()?.category }}</li>
+	<li>{{ confD()?.date | date:'yyyy-MM-dd' }}</li>
+	<li>{{ confD()?.nbPlaces }}</li>
+	<li>{{ confD()?.nbLikes }}</li>
+	<li><img src="{{ confD()?.imageUrl }}"/></li>
+
+</ul>
+
+</div>
+

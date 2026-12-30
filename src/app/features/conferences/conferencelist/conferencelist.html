@@ -1,0 +1,30 @@
+<h1>{{ title }}</h1>
+
+<div>
+	<input type="text" placeholder="Taper le titre" [(ngModel)]="searchItem" />
+</div>
+
+<div class="container" style="display: flex; flex-wrap: wrap; gap: 20px;">
+	@for(conf of search();track conf.id) {
+		@if(conf.nbPlaces > 0) {
+			<!--La balise <app-card> est utilisée pour afficher les informations de chaque conférence 
+			en utilisant le composant Card. Le paramètre [confCard] est utilisé pour passer 
+			l'objet conf à la propriété confCard du composant Card.-->
+			<app-card [confCard]="conf" (addFav)="addToFavorites($event)" (addLike)="liker($event)"></app-card> 
+
+		}
+	}
+	@empty {
+		<p>Aucune conférence disponible.</p>
+	}
+</div>
+<div>
+	<ul>
+		@for(fconf of favoritesListe();track fconf.id) {
+			<app-favorite [confFav]="fconf"></app-favorite>
+		}
+		@empty {
+			<p>Aucune conférence favorite.</p>
+		}
+	</ul>
+</div>

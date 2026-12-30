@@ -1,0 +1,15 @@
+<div class="card" style="width: 18rem;">
+	<!-- Property Binding [src]-->
+	<img [src]="confCard().imageUrl" class="card-img-top" alt="...">
+	<div class="card-body">
+		<h5 class="card-title">{{ confCard().titre | uppercase }}</h5>
+		<p class="card-text">{{ confCard().category }}</p>
+		<p class="card-text">{{ confCard().date | date:'dd/MM/yyyy' }}</p>
+		<!-- Event Binding (click)-->
+		<a class="btn btn-primary" (click)="addFav.emit(confCard())">Add to Favorites</a>
+		<a class="btn btn-primary" (click)="addLike.emit(confCard().id)">Liker {{confCard().nbLikes}}</a>
+		<a class="btn btn-primary" [routerLink]="['/conferences', confCard().id]">Details</a>
+
+
+	</div>
+</div>
