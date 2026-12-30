@@ -1,5 +1,5 @@
 import { Component, signal } from '@angular/core';
-import { Conference } from '../../models/conference';
+import { Conference } from '../../../models/conference';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 
